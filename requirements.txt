@@ -1,0 +1,40 @@
+# Core Backend
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# Database
+sqlalchemy==2.0.25
+psycopg2-binary==2.9.9
+alembic==1.13.1
+
+# Vector Search & Embeddings
+faiss-cpu==1.7.4
+openai==1.10.0
+sentence-transformers==2.3.1
+tiktoken==0.5.2
+
+# Keyword Search
+rank-bm25==0.2.2
+nltk==3.8.1
+
+# Utilities
+python-multipart==0.0.6
+python-dotenv==1.0.0
+pyyaml==6.0.1
+httpx==0.26.0
+
+# Evaluation & Metrics
+numpy==1.26.3
+scikit-learn==1.4.0
+pandas==2.1.4
+
+# Logging & Monitoring
+loguru==0.7.2
+
+# Testing
+pytest==7.4.4
+pytest-asyncio==0.23.3
+pytest-cov==4.1.0
+
